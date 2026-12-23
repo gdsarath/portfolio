@@ -167,6 +167,44 @@
       font-size: 2rem; font-weight: 700; color: var(--white);
     }
     .hero-stat-lbl { font-size: 0.72rem; color: rgba(255,255,255,0.5); }
+    /* ── EXPERIENCE ── */
+#experience { background: var(--paper); }
+.exp-list { border-left: 1px solid rgba(184,134,11,0.4); }
+.exp-item {
+  display: grid; grid-template-columns: 220px 1fr;
+  gap: 3rem; position: relative;
+  padding: 0 0 3.5rem 2.5rem;
+}
+.exp-item:last-child { padding-bottom: 0; }
+.exp-item::before {
+  content: ''; position: absolute; left: -6px; top: 0.4rem;
+  width: 11px; height: 11px; background: var(--gold);
+}
+.exp-date {
+  font-family: 'DM Mono', monospace; font-size: 0.8rem;
+  color: var(--accent); line-height: 1.7;
+}
+.exp-date span { display: block; color: var(--muted); }
+.exp-role {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.35rem; font-weight: 700;
+  color: var(--accent); margin-bottom: 0.3rem;
+}
+.exp-company { font-size: 0.9rem; font-weight: 500; margin-bottom: 1rem; }
+.exp-points { padding-left: 1.1rem; }
+.exp-points li {
+  font-size: 0.92rem; color: var(--muted);
+  line-height: 1.7; margin-bottom: 0.5rem;
+}
+.exp-points li::marker { color: var(--gold); }
+
+@media (max-width: 900px) {
+  .exp-item { grid-template-columns: 1fr; gap: 0.8rem; padding-left: 1.8rem; }
+}
+@media (max-width: 760px) {
+  .nav-links { gap: 0.9rem; }
+  .nav-links a { font-size: 0.68rem; letter-spacing: 0.05em; }
+}
 
     /* ── SECTION COMMON ──────────────────────────────────── */
     section { padding: 6rem 4rem; }
